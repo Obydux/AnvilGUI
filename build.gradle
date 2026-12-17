@@ -17,7 +17,7 @@ subprojects {
 allprojects {
     apply plugin: 'java-library'
     group = 'net.wesjd'
-    version = '2.0.4-SNAPSHOT'
+    version = '2.0.5-SNAPSHOT'
 
 
     apply plugin: 'com.diffplug.spotless'
@@ -90,8 +90,8 @@ allprojects {
 
 // parent uses java 21
 java {
-    sourceCompatibility = JavaVersion.VERSION_21
-    targetCompatibility = JavaVersion.VERSION_21
+    sourceCompatibility = JavaVersion.VERSION_25
+    targetCompatibility = JavaVersion.VERSION_25
 }
 
 // Java versions
@@ -142,6 +142,8 @@ dependencies {
     implementation project(':NMS:1_21_R7')
     implementation project(':NMS:26_R1')
     implementation project(':NMS:26_R2')
+    implementation project(':NMS:26_R3')
+    implementation project(':NMS:26_R4')
     implementation project(':NMS:paper')
 }
 
